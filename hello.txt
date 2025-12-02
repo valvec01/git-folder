@@ -1,3 +1,6 @@
 "Hello Git" 
 Git is cool
 
+
+Practicing the basics
+
